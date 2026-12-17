@@ -14,7 +14,8 @@
       "maximum": 120,
       "default": 15,
       "title": "Time shown",
-      "description": "How long a text stays on the mirror before it fades away. A text that arrives meanwhile waits its turn.",
+      "description": "How long a text stays before it fades away.",
+      "help": "A text that arrives meanwhile waits its turn.",
       "unit": "s"
     },
     "size": {
@@ -40,7 +41,7 @@
       "format": "password",
       "default": "",
       "title": "Access token",
-      "description": "Password for sending heads-ups. Empty: anyone on your home network can send one.",
+      "description": "Password for sending heads-ups.",
       "help": "Empty: anyone on your home network can send a heads-up to http://mirrordash.local/api/modules/<name>/show (the name is shown on this module's card in the admin). With a token set, every call must carry it, in an X-Token header or a token address parameter."
     },
     "any_sender": {
@@ -62,7 +63,8 @@
       "type": "array",
       "default": [],
       "title": "Texts at set times",
-      "description": "A text shown once at a time of day, in the mirror's time zone. A text due while the screen is off waits for it, within the hours above.",
+      "description": "A text shown once at a time of day.",
+      "help": "The time is in the mirror's time zone. A text due while the screen is off waits for it, within the hours above.",
       "items": {
         "type": "object",
         "title": "Text",
@@ -114,7 +116,8 @@
       "type": "string",
       "default": "",
       "title": "Field in a JSON answer",
-      "description": "If the answer is JSON, the path to the text in it, such as state.message. Empty: the answer itself is the text.",
+      "description": "Path to the text in a JSON answer, e.g. state.message.",
+      "help": "If the answer is JSON, the path to the text in it, such as state.message. Empty: the answer itself is the text.",
       "group": "From a Watched Address"
     }
   },
